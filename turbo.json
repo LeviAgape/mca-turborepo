@@ -1,0 +1,15 @@
+﻿{
+    "$schema": "https://json.schemastore.org/turbo.json",
+    "tasks": { 
+      "dev": {
+        "cache": false,
+        "persistent": true
+      },
+      "build": {
+        "outputs": ["dist/**", "build/**"],
+        "dependsOn": ["^build"]
+      },
+      "lint": {},
+      "test": {}
+    }
+  }
